@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - STL Viewer</title>
+    <style>
+        :root {
+            --primary: #0284c7;
+            --primary-dark: #0369a1;
+            --bg: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --accent: #38bdf8;
+        }
+ 
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+ 
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            line-height: 1.7;
+            padding: 40px 20px;
+        }
+ 
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--card-bg);
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+            border: 1px solid var(--border);
+        }
+ 
+        .header {
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 24px;
+            margin-bottom: 30px;
+        }
+ 
+        .badge {
+            display: inline-block;
+            background-color: rgba(56, 189, 248, 0.15);
+            color: var(--accent);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 20px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 12px;
+        }
+ 
+        h1 {
+            font-size: 28px;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 8px;
+        }
+ 
+        .meta {
+            color: var(--text-muted);
+            font-size: 14px;
+        }
+ 
+        h2 {
+            font-size: 20px;
+            color: var(--accent);
+            margin-top: 32px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+ 
+        p, li {
+            color: var(--text-muted);
+            font-size: 15px;
+            margin-bottom: 12px;
+        }
+ 
+        ul {
+            padding-left: 24px;
+            margin-bottom: 16px;
+        }
+ 
+        li {
+            margin-bottom: 6px;
+        }
+ 
+        strong {
+            color: #ffffff;
+        }
+ 
+        .highlight-box {
+            background-color: rgba(2, 132, 199, 0.1);
+            border-left: 4px solid var(--primary);
+            padding: 16px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+ 
+        .highlight-box p {
+            color: var(--text-main);
+            margin: 0;
+            font-size: 14px;
+        }
+ 
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            font-size: 13px;
+            color: var(--text-muted);
+            text-align: center;
+        }
+ 
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+ 
+        a:hover {
+            text-decoration: underline;
+        }
+ 
+        @media (max-width: 600px) {
+            body {
+                padding: 16px;
+            }
+            .container {
+                padding: 24px;
+            }
+            h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+ 
+<div class="container">
+    <div class="header">
+        <span class="badge">Privacy Policy</span>
+        <h1>STL Viewer</h1>
+        <p class="meta">Application ID: <code>com.aistudio.stlviewer.rvkx</code> • Effective Date: September 18, 2026</p>
+    </div>
+ 
+    <div class="highlight-box">
+        <p><strong>Summary:</strong> STL Viewer is designed with an <em>offline-first, privacy-by-default</em> architecture. We do <strong>not</strong> collect, sell, or transmit any personal information, and your 3D STL models and CAD files <strong>never leave your device</strong>.</p>
+    </div>
+ 
+    <h2>1. Information We Collect</h2>
+    <p>We believe in data minimization. STL Viewer does not require user registration or account creation, and does not collect personally identifiable information (PII).</p>
+    <ul>
+        <li><strong>No Personal Information:</strong> We do not collect your name, email address, phone number, physical location, or contact list.</li>
+        <li><strong>No File Uploads:</strong> When you open an STL file (ASCII or binary), it is parsed and rendered entirely on your device's GPU/CPU using native OpenGL ES. Files are never uploaded to any remote server or cloud service.</li>
+    </ul>
+ 
+    <h2>2. Device Storage & File Access</h2>
+    <p>To provide 3D model visualization and video export features, the app interacts with your local device storage strictly through secure Android system APIs:</p>
+    <ul>
+        <li><strong>Opening STL Files:</strong> We use the standard Android Storage Access Framework (SAF) system file picker. The app only accesses the specific files you explicitly choose to open.</li>
+        <li><strong>MP4 Video & Image Export:</strong> When exporting 360° turntable videos or snapshots, files are generated locally via hardware video encoding (MediaCodec) and saved to your local storage or gallery (<code>Movies/STLViewer</code>).</li>
+    </ul>
+ 
+    <h2>3. Third-Party Services & Advertising</h2>
+    <p>STL Viewer does not integrate third-party analytics trackers (such as Google Analytics or Firebase Crashlytics) or targeted advertising SDKs that monitor your cross-app behavior.</p>
+ 
+    <h2>4. App Permissions</h2>
+    <p>STL Viewer requests only minimal system capabilities essential for application functionality:</p>
+    <ul>
+        <li><code>INTERNET</code> (if applicable for external web documentation links): No background tracking or server communications are performed.</li>
+        <li><code>Scoped Storage / MediaStore</code>: Used exclusively to save user-exported MP4 videos and images to your public Movies directory upon your explicit request.</li>
+    </ul>
+ 
+    <h2>5. Children’s Privacy (COPPA Compliance)</h2>
+    <p>Our application does not knowingly collect or solicit personal information from children under the age of 13. Since we do not collect any personal data, STL Viewer is safe for users of all ages, including students, makers, and educators.</p>
+ 
+    <h2>6. Security of Your CAD Files</h2>
+    <p>All 3D model analysis, triangle mesh calculations, bounding box dimensions, and cross-section slicing occur strictly in-memory on your local hardware. Your intellectual property and proprietary 3D designs remain completely confidential and under your full control.</p>
+ 
+    <h2>7. Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time to reflect changes in legal requirements or app features. Any updates will be posted on this page with a revised "Effective Date".</p>
+ 
+    <h2>8. Contact Us</h2>
+    <p>If you have any questions, suggestions, or concerns regarding this Privacy Policy or our practices, please reach out to us at:</p>
+    <p>
+        <strong>Support Email:</strong> <a href="mailto:animeshmanna175@gmail.com">animeshmanna175@gmail.com</a><br>
+        <strong>Developer:</strong> STL Viewer Team
+    </p>
+ 
+    <div class="footer">
+        &copy; 2026 STL Viewer. All rights reserved.
+    </div>
+</div>
+ 
+</body>
+</html>
